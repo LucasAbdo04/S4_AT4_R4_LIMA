@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+
+
+<label for="nome">Nome Completo</label>
+<input type="text" id="nome" name="nome" required maxlength="80">
+
+
+<label for="cidade">Cidade</label>
+<input type="text" id="cidade" name="cidade" required>
+
+
+<label for="email">Email</label>
+<input type="email" id="email" name="email" required pattern="^[\w.-]+@[\w.-]+\.[A-Za-z]{2,}$">
+
+
+<label for="telefone">Telefone</label>
+<input type="tel" id="telefone" name="telefone" required pattern="^(\(?\d{2}\)?\s?)?(\d{4,5}-?\d{4})$">
+
+
+<label for="arquivo">Documento de Identidade</label>
+<input type="file" id="arquivo" name="arquivo" required>
+</fieldset>
+
+
+<fieldset>
+<legend>Informações do Workshop</legend>
+
+
+<label for="faixa">Faixa Etária</label>
+<select id="faixa" name="faixa" required>
+<option value="">Selecione...</option>
+<option value="18-25">18 a 25</option>
+<option value="26-35">26 a 35</option>
+<option value="36-50">36 a 50</option>
+<option value="50+">Acima de 50</option>
+</select>
+
+
+<label for="area">Área de Interesse</label>
+<select id="area" name="area" required>
+<option value="">Selecione...</option>
+<option value="frontend">Front-End</option>
+<option value="backend">Back-End</option>
+<option value="fullstack">Full Stack</option>
+</select>
+
+
+<p>Turno Preferencial</p>
+<label><input type="radio" name="turno" value="manha" required> Manhã</label>
+<label><input type="radio" name="turno" value="tarde"> Tarde</label>
+<label><input type="radio" name="turno" value="noite"> Noite</label>
+
+
+<p>Tópicos de Interesse</p>
+<label><input type="checkbox" name="topicos" value="html"> HTML</label>
+<label><input type="checkbox" name="topicos" value="css"> CSS</label>
+<label><input type="checkbox" name="topicos" value="js"> JavaScript</label>
+</fieldset>
+
+
+<fieldset>
+<legend>Comentários</legend>
+<label for="coment">Comentários</label>
+<textarea id="coment" name="coment" minlength="5" placeholder="Escreva aqui..."></textarea>
+</fieldset>
+
+
+<button type="submit">Enviar Inscrição</button>
+</form>
+</body>
+</html>
